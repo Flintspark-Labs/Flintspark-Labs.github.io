@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flintspark Labs</title>
+<meta name="description" content="Projects and presentations from Flintspark Labs.">
+<style>
+  :root{
+    --ink:#0B1220; --slate-800:#1E293B; --slate-700:#334155; --slate-600:#475569;
+    --slate-400:#94A3B8; --slate-300:#CBD5E1; --slate-200:#E2E8F0; --white:#fff;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--ink);color:var(--slate-200);
+    font:16px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+    display:flex;justify-content:center;padding:9vh 24px 8vh;}
+  main{width:100%;max-width:720px;}
+  .mark{display:flex;align-items:center;gap:12px;color:var(--slate-300);
+    font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:44px;}
+  .mark svg{width:26px;height:26px;}
+  h1{font-size:clamp(2rem,5vw,2.9rem);line-height:1.1;letter-spacing:-.02em;
+    color:var(--white);font-weight:600;margin:0 0 12px;}
+  .sub{color:var(--slate-400);margin:0 0 44px;font-size:1.02rem;}
+  a.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--slate-700);
+    border-radius:14px;padding:22px 24px;margin-bottom:14px;background:rgba(30,41,59,.35);
+    transition:border-color .18s, background .18s, transform .18s;}
+  a.card:hover{border-color:var(--slate-600);background:rgba(30,41,59,.6);transform:translateY(-2px);}
+  .card h2{margin:0 0 6px;font-size:1.16rem;color:var(--white);font-weight:600;letter-spacing:-.01em;}
+  .card p{margin:0;color:var(--slate-400);font-size:.94rem;}
+  .card .meta{display:block;margin-top:10px;color:var(--slate-600);font-size:.78rem;
+    letter-spacing:.09em;text-transform:uppercase;}
+  footer{margin-top:52px;color:var(--slate-600);font-size:.84rem;}
+  footer a{color:var(--slate-400);}
+</style>
+</head>
+<body>
+<main>
+  <div class="mark">
+    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true">
+      <clipPath id="c"><polygon points="50,5 75,30 75,70 50,95 25,70 25,30"/></clipPath>
+      <g clip-path="url(#c)" opacity=".55">
+        <path d="M22,30 H78 M22,50 H78 M22,70 H78" stroke-width="1.4"/>
+        <path d="M35,12 V88 M65,12 V88" stroke-width="1.4"/>
+        <path d="M35,30 L50,50 L65,30 M35,70 L50,50 L65,70" stroke-width="1"/>
+      </g>
+      <circle cx="50" cy="50" r="7" stroke-width="2.5"/>
+      <circle cx="50" cy="50" r="3.4" fill="currentColor" stroke="none"/>
+      <polygon points="50,5 75,30 75,70 50,95 25,70 25,30" stroke-width="2.5"/>
+    </svg>
+    Flintspark Labs
+  </div>
+
+  <h1>Projects &amp; talks</h1>
+  <p class="sub">Things built at Flintspark Labs, published here.</p>
+
+  <a class="card" href="/nlp-history/">
+    <h2>We Taught Rocks to Talk</h2>
+    <p>A fast history of natural language processing — from Markov counting letters
+       by hand in 1913 to autonomous agents in 2026.</p>
+    <span class="meta">Presentation · 56 slides</span>
+  </a>
+
+  <footer>
+    <a href="https://flintsparklabs.com">flintsparklabs.com</a>
+  </footer>
+</main>
+</body>
+</html>
